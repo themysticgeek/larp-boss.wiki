@@ -1,4 +1,6 @@
-The following roles are included in the core application:
+LARP Boss uses [spatie/laravel-permission](https://github.com/spatie/laravel-permission) for User/Role/Permission configuration
+
+The following roles are included in the LARP Boss core application:
 
 Independent Roles: 
 * SuperAdmin
