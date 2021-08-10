@@ -1,6 +1,6 @@
 LARP Boss uses [spatie/laravel-permission](https://github.com/spatie/laravel-permission) for User/Role/Permission configuration
 
-The following permissions are utilized within the LARP Boss App
+The following permissions are included in the LARP Boss core application:
 * user-list
 * user-create
 * user-view
