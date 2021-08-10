@@ -1,5 +1,3 @@
-# SuperAdmin
-
 Description of SuperAdmin role here
 
 Permissions:
