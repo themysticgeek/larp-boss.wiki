@@ -1,3 +1,3 @@
 Text Here
 
-Model file location: [https://github.com/themysticgeek/larp-boss/blob/main/app/Models/User.php](App\Models\User)
+Model file location: [App\Models\User](https://github.com/themysticgeek/larp-boss/blob/main/app/Models/User.php)
