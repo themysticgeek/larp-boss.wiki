@@ -2,19 +2,19 @@ LARP Boss uses [spatie/laravel-permission](https://github.com/spatie/laravel-per
 
 The following permissions are included in the LARP Boss core application:
 
-User Model
+[User](https://github.com/themysticgeek/larp-boss/wiki/Model:-User) Model
 * [user list](https://github.com/themysticgeek/larp-boss/wiki/Permission:-user-list)
 * [user create](https://github.com/themysticgeek/larp-boss/wiki/Permission:-user-create)
 * [user view](https://github.com/themysticgeek/larp-boss/wiki/Permission:-user-view)
 * [user edit](https://github.com/themysticgeek/larp-boss/wiki/Permission:-user-edit)
 * [user delete](https://github.com/themysticgeek/larp-boss/wiki/Permission:-user-delete)
 
-Role Model
+[Role](https://github.com/themysticgeek/larp-boss/wiki/Model:-Role) Model
 * [role list](https://github.com/themysticgeek/larp-boss/wiki/Permission:-role-list)
 * [role edit](https://github.com/themysticgeek/larp-boss/wiki/Permission:-role-edit)
 * [role delete](https://github.com/themysticgeek/larp-boss/wiki/Permission:-role-delete)
 
-Chapter Model
+[Chapter](https://github.com/themysticgeek/larp-boss/wiki/Model:-Chapter) Model
 * [chapter list](https://github.com/themysticgeek/larp-boss/wiki/Permission:-chapter-list)
 * [chapter create](https://github.com/themysticgeek/larp-boss/wiki/Permission:-chapter-create)
 * [chapter edit global](https://github.com/themysticgeek/larp-boss/wiki/Permission:-chapter-edit-global)
